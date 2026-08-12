@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1329"/><stop offset="100%" stop-color="#050a14"/></linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00d2ff"/><stop offset="100%" stop-color="#00f5a0"/></linearGradient>
+  </defs>
+  <g id="Page1_Home_Search_Screen">
+    <rect width="390" height="844" rx="36" fill="url(#bg1)"/>
+    <!-- Status bar -->
+    <text x="30" y="34" fill="#FFF" font-family="sans-serif" font-size="14" font-weight="700">9:41</text>
+    <!-- Header -->
+    <text x="24" y="80" fill="#8E9BAE" font-family="sans-serif" font-size="13">Location 📍</text>
+    <text x="24" y="100" fill="#FFF" font-family="sans-serif" font-size="18" font-weight="800">Downtown, NY ▾</text>
+    <circle cx="340" cy="90" r="20" fill="url(#accent1)"/>
+    <text x="340" y="95" fill="#0b1329" font-family="sans-serif" font-size="14" font-weight="800" text-anchor="middle">JD</text>
+    
+    <!-- Hero banner -->
+    <rect x="24" y="130" width="342" height="120" rx="20" fill="url(#accent1)"/>
+    <text x="44" y="165" fill="#0b1329" font-family="sans-serif" font-size="20" font-weight="900">Find Medicine Fast</text>
+    <text x="44" y="188" fill="#0b1329" font-family="sans-serif" font-size="13" opacity="0.8">Compare prices across 50+ local stores</text>
+    <rect x="44" y="200" width="130" height="32" rx="10" fill="#0b1329"/>
+    <text x="109" y="221" fill="#00f5a0" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Scan Rx Now 📷</text>
+
+    <!-- Search input -->
+    <rect x="24" y="266" width="342" height="50" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(0,245,160,0.3)"/>
+    <text x="44" y="297" fill="#8E9BAE" font-family="sans-serif" font-size="14">🔍 Search generic or brand medicine...</text>
+
+    <!-- Quick Actions -->
+    <text x="24" y="345" fill="#FFF" font-family="sans-serif" font-size="16" font-weight="700">Quick Services</text>
+    <g transform="translate(24, 360)">
+      <rect width="75" height="75" rx="16" fill="rgba(0,210,255,0.1)"/>
+      <text x="37" y="40" fill="#00d2ff" font-family="sans-serif" font-size="24" text-anchor="middle">💊</text>
+      <text x="37" y="62" fill="#FFF" font-family="sans-serif" font-size="11" text-anchor="middle">Meds</text>
+    </g>
+    <g transform="translate(113, 360)">
+      <rect width="75" height="75" rx="16" fill="rgba(0,245,160,0.1)"/>
+      <text x="37" y="40" fill="#00f5a0" font-family="sans-serif" font-size="24" text-anchor="middle">🏥</text>
+      <text x="37" y="62" fill="#FFF" font-family="sans-serif" font-size="11" text-anchor="middle">Map</text>
+    </g>
+    <g transform="translate(202, 360)">
+      <rect width="75" height="75" rx="16" fill="rgba(255,193,7,0.1)"/>
+      <text x="37" y="40" fill="#FFC107" font-family="sans-serif" font-size="24" text-anchor="middle">📋</text>
+      <text x="37" y="62" fill="#FFF" font-family="sans-serif" font-size="11" text-anchor="middle">Upload</text>
+    </g>
+    <g transform="translate(291, 360)">
+      <rect width="75" height="75" rx="16" fill="rgba(255,82,82,0.1)"/>
+      <text x="37" y="40" fill="#FF5252" font-family="sans-serif" font-size="24" text-anchor="middle">⚡</text>
+      <text x="37" y="62" fill="#FFF" font-family="sans-serif" font-size="11" text-anchor="middle">Express</text>
+    </g>
+
+    <!-- Top Medicines -->
+    <text x="24" y="470" fill="#FFF" font-family="sans-serif" font-size="16" font-weight="700">Top Available Near You</text>
+    
+    <g transform="translate(24, 485)">
+      <rect width="342" height="90" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <text x="20" y="35" fill="#FFF" font-family="sans-serif" font-size="15" font-weight="700">Amoxicillin 500mg</text>
+      <text x="20" y="55" fill="#8E9BAE" font-family="sans-serif" font-size="12">CityCare Pharmacy (0.4 mi)</text>
+      <text x="20" y="75" fill="#00f5a0" font-family="sans-serif" font-size="14" font-weight="800">$12.49</text>
+      <rect x="250" y="25" width="72" height="38" rx="10" fill="url(#accent1)"/>
+      <text x="286" y="49" fill="#0b1329" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">View →</text>
+    </g>
+
+    <g transform="translate(24, 590)">
+      <rect width="342" height="90" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <text x="20" y="35" fill="#FFF" font-family="sans-serif" font-size="15" font-weight="700">Metformin 850mg</text>
+      <text x="20" y="55" fill="#8E9BAE" font-family="sans-serif" font-size="12">HealthFirst Pharmacy (0.8 mi)</text>
+      <text x="20" y="75" fill="#00d2ff" font-family="sans-serif" font-size="14" font-weight="800">$8.99</text>
+      <rect x="250" y="25" width="72" height="38" rx="10" fill="rgba(255,255,255,0.1)"/>
+      <text x="286" y="49" fill="#FFF" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">View →</text>
+    </g>
+
+    <!-- Bottom Navbar -->
+    <rect y="760" width="390" height="84" fill="#050a14" stroke="rgba(255,255,255,0.08)"/>
+    <text x="50" y="805" fill="#00f5a0" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">● Home</text>
+    <text x="120" y="805" fill="#8E9BAE" font-family="sans-serif" font-size="11" text-anchor="middle">Search</text>
+    <text x="195" y="805" fill="#8E9BAE" font-family="sans-serif" font-size="11" text-anchor="middle">Rx Scan</text>
+    <text x="270" y="805" fill="#8E9BAE" font-family="sans-serif" font-size="11" text-anchor="middle">Cart</text>
+    <text x="340" y="805" fill="#8E9BAE" font-family="sans-serif" font-size="11" text-anchor="middle">Account</text>
+  </g>
+</svg>

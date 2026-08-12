@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2800 1000" width="2800" height="1000">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#020409"/>
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#00f5a0"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#00f5a0"/>
+    </marker>
+  </defs>
+
+  <!-- Big Figma Canvas Frame -->
+  <rect width="2800" height="1000" fill="url(#canvasBg)"/>
+
+  <!-- Figma Canvas Title Header -->
+  <g transform="translate(60, 50)">
+    <text x="0" y="0" fill="#FFFFFF" font-family="sans-serif" font-size="32" font-weight="900">MedFind App - Complete Figma Page-to-Page User Flow</text>
+    <text x="0" y="30" fill="#8E9BAE" font-family="sans-serif" font-size="16">6 Screens Architecture • Drag &amp; Drop into Figma to edit frames &amp; prototype links</text>
+  </g>
+
+  <!-- Flow Arrows connecting pages -->
+  <path d="M 430 500 C 460 500, 470 500, 500 500" stroke="#00f5a0" stroke-width="4" stroke-dasharray="6 4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 870 500 C 900 500, 910 500, 940 500" stroke="#00f5a0" stroke-width="4" stroke-dasharray="6 4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 1310 500 C 1340 500, 1350 500, 1380 500" stroke="#00f5a0" stroke-width="4" stroke-dasharray="6 4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 1750 500 C 1780 500, 1790 500, 1820 500" stroke="#00f5a0" stroke-width="4" stroke-dasharray="6 4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 2190 500 C 2220 500, 2230 500, 2260 500" stroke="#00f5a0" stroke-width="4" stroke-dasharray="6 4" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Screen 1: Home -->
+  <g transform="translate(60, 120)">
+    <text x="195" y="-15" fill="#00f5a0" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">PAGE 01: Home &amp; Search</text>
+    <rect width="370" height="800" rx="24" fill="rgba(255,255,255,0.02)" stroke="#00f5a0" stroke-width="2"/>
+    <text x="185" y="400" fill="#8E9BAE" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Frame 1: Home Dashboard</text>
+  </g>
+
+  <!-- Screen 2: Details -->
+  <g transform="translate(500, 120)">
+    <text x="195" y="-15" fill="#00d2ff" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">PAGE 02: Medicine Compare</text>
+    <rect width="370" height="800" rx="24" fill="rgba(255,255,255,0.02)" stroke="#00d2ff" stroke-width="2"/>
+    <text x="185" y="400" fill="#8E9BAE" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Frame 2: Drug Details &amp; Prices</text>
+  </g>
+
+  <!-- Screen 3: Map -->
+  <g transform="translate(940, 120)">
+    <text x="195" y="-15" fill="#FFC107" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">PAGE 03: Live Radar Map</text>
+    <rect width="370" height="800" rx="24" fill="rgba(255,255,255,0.02)" stroke="#FFC107" stroke-width="2"/>
+    <text x="185" y="400" fill="#8E9BAE" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Frame 3: Pharmacy Store Locator</text>
+  </g>
+
+  <!-- Screen 4: Rx Scan -->
+  <g transform="translate(1380, 120)">
+    <text x="195" y="-15" fill="#FF5252" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">PAGE 04: Prescription Scanner</text>
+    <rect width="370" height="800" rx="24" fill="rgba(255,255,255,0.02)" stroke="#FF5252" stroke-width="2"/>
+    <text x="185" y="400" fill="#8E9BAE" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Frame 4: AI Scan &amp; Rx Upload</text>
+  </g>
+
+  <!-- Screen 5: Cart -->
+  <g transform="translate(1820, 120)">
+    <text x="195" y="-15" fill="#00f5a0" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">PAGE 05: Cart &amp; Checkout</text>
+    <rect width="370" height="800" rx="24" fill="rgba(255,255,255,0.02)" stroke="#00f5a0" stroke-width="2"/>
+    <text x="185" y="400" fill="#8E9BAE" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Frame 5: Cart &amp; Breakdown</text>
+  </g>
+
+  <!-- Screen 6: Order Status -->
+  <g transform="translate(2260, 120)">
+    <text x="195" y="-15" fill="#00d2ff" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">PAGE 06: Live Order Tracking</text>
+    <rect width="370" height="800" rx="24" fill="rgba(255,255,255,0.02)" stroke="#00d2ff" stroke-width="2"/>
+    <text x="185" y="400" fill="#8E9BAE" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Frame 6: Live Delivery Status</text>
+  </g>
+</svg>

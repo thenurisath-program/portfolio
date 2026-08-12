@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1329"/>
+      <stop offset="100%" stop-color="#050a14"/>
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#00f5a0"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.08)"/>
+      <stop offset="100%" stop-color="rgba(255, 255, 255, 0.02)"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas Frame (Figma Mobile Frame 390x844) -->
+  <g id="MedFind_Mobile_App_Screen">
+    <rect width="390" height="844" rx="40" fill="url(#bgGradient)"/>
+
+    <!-- Status Bar -->
+    <g id="StatusBar" opacity="0.8">
+      <text x="32" y="34" fill="#FFFFFF" font-family="System-UI, sans-serif" font-size="14" font-weight="600">9:41</text>
+      <!-- Battery & Wifi icons mockup -->
+      <circle cx="330" cy="30" r="3" fill="#FFFFFF"/>
+      <circle cx="340" cy="30" r="4" fill="#FFFFFF"/>
+      <rect x="350" y="24" width="18" height="10" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="352" y="26" width="12" height="6" rx="1.5" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Header User Info -->
+    <g id="Header" transform="translate(24, 60)">
+      <!-- Avatar -->
+      <circle cx="24" cy="24" r="24" fill="#00d2ff" opacity="0.2"/>
+      <circle cx="24" cy="24" r="22" fill="url(#accentGradient)"/>
+      <text x="24" y="29" fill="#0b1329" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle">JD</text>
+      
+      <!-- Greeting -->
+      <text x="60" y="18" fill="#8E9BAE" font-family="sans-serif" font-size="12">Good Morning 👋</text>
+      <text x="60" y="36" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700">Jane Doe</text>
+
+      <!-- Notification Icon -->
+      <rect x="300" y="4" width="40" height="40" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)"/>
+      <path d="M320 18 C316 18 314 21 314 25 L314 28 L312 30 L328 30 L326 28 L326 25 C326 21 324 18 320 18 Z" fill="#00f5a0"/>
+      <circle cx="323" cy="15" r="3" fill="#FF5252"/>
+    </g>
+
+    <!-- Search Bar -->
+    <g id="SearchBar" transform="translate(24, 130)" filter="url(#shadow)">
+      <rect width="342" height="54" rx="16" fill="rgba(255, 255, 255, 0.07)" stroke="rgba(0, 245, 160, 0.3)" stroke-width="1.5"/>
+      <!-- Search Icon -->
+      <circle cx="28" cy="27" r="7" fill="none" stroke="#00f5a0" stroke-width="2"/>
+      <line x1="33" y1="32" x2="40" y2="39" stroke="#00f5a0" stroke-width="2" stroke-linecap="round"/>
+      <text x="52" y="32" fill="#8E9BAE" font-family="sans-serif" font-size="14">Search medicines, salt name, or pharmacy...</text>
+      <!-- Filter Button -->
+      <rect x="296" y="9" width="36" height="36" rx="10" fill="url(#accentGradient)"/>
+      <path d="M310 21 L318 21 M312 27 L316 27" stroke="#0b1329" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Quick Upload Prescription Banner -->
+    <g id="PrescriptionBanner" transform="translate(24, 204)">
+      <rect width="342" height="100" rx="20" fill="url(#accentGradient)"/>
+      <text x="24" y="38" fill="#0b1329" font-family="sans-serif" font-size="18" font-weight="800">Upload Prescription</text>
+      <text x="24" y="58" fill="#0b1329" font-family="sans-serif" font-size="12" opacity="0.8">Get instant medicine match &amp; lowest prices</text>
+      
+      <!-- Action Pill -->
+      <rect x="24" y="68" width="115" height="24" rx="12" fill="#0b1329"/>
+      <text x="81" y="84" fill="#00f5a0" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">Scan Rx Now 📷</text>
+
+      <!-- Decorative Rx Graphic -->
+      <circle cx="290" cy="50" r="32" fill="rgba(11, 19, 41, 0.15)"/>
+      <text x="290" y="58" fill="#0b1329" font-family="serif" font-size="32" font-weight="900" text-anchor="middle">Rx</text>
+    </g>
+
+    <!-- Categories Section -->
+    <g id="CategoriesSection" transform="translate(24, 324)">
+      <text x="0" y="16" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">Categories</text>
+      <text x="342" y="16" fill="#00f5a0" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="end">See All</text>
+
+      <!-- Category Chips -->
+      <g transform="translate(0, 30)">
+        <rect width="80" height="40" rx="12" fill="rgba(0, 245, 160, 0.15)" stroke="#00f5a0" stroke-width="1"/>
+        <text x="40" y="25" fill="#00f5a0" font-family="sans-serif" font-size="12" font-weight="600" text-anchor="middle">💊 All</text>
+      </g>
+      <g transform="translate(90, 30)">
+        <rect width="90" height="40" rx="12" fill="rgba(255, 255, 255, 0.05)"/>
+        <text x="45" y="25" fill="#8E9BAE" font-family="sans-serif" font-size="12" text-anchor="middle">🩺 Cardiac</text>
+      </g>
+      <g transform="translate(190, 30)">
+        <rect width="90" height="40" rx="12" fill="rgba(255, 255, 255, 0.05)"/>
+        <text x="45" y="25" fill="#8E9BAE" font-family="sans-serif" font-size="12" text-anchor="middle">🩸 Diabetes</text>
+      </g>
+      <g transform="translate(290, 30)">
+        <rect width="80" height="40" rx="12" fill="rgba(255, 255, 255, 0.05)"/>
+        <text x="40" y="25" fill="#8E9BAE" font-family="sans-serif" font-size="12" text-anchor="middle">🌿 Herbal</text>
+      </g>
+    </g>
+
+    <!-- Nearby Pharmacies Section -->
+    <g id="NearbyPharmacies" transform="translate(24, 420)">
+      <text x="0" y="16" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="700">Nearby Pharmacies</text>
+      <text x="342" y="16" fill="#8E9BAE" font-family="sans-serif" font-size="13" text-anchor="end">Live Map 📍</text>
+
+      <!-- Pharmacy Card 1 -->
+      <g id="PharmacyCard1" transform="translate(0, 30)" filter="url(#shadow)">
+        <rect width="342" height="110" rx="16" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+        
+        <!-- Pharmacy Icon Badge -->
+        <rect x="16" y="16" width="48" height="48" rx="12" fill="rgba(0, 210, 255, 0.15)"/>
+        <text x="40" y="46" fill="#00d2ff" font-family="sans-serif" font-size="22" text-anchor="middle">🏥</text>
+
+        <!-- Title & Distance -->
+        <text x="76" y="32" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">MediQuick Pharmacy</text>
+        <text x="76" y="50" fill="#8E9BAE" font-family="sans-serif" font-size="12">📍 0.4 miles away • Open 24/7</text>
+
+        <!-- Stock Status Badge -->
+        <rect x="76" y="64" width="90" height="22" rx="6" fill="rgba(0, 245, 160, 0.15)"/>
+        <text x="121" y="79" fill="#00f5a0" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">● Stock Ready</text>
+
+        <!-- Action Button -->
+        <rect x="250" y="35" width="76" height="36" rx="10" fill="url(#accentGradient)"/>
+        <text x="288" y="58" fill="#0b1329" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">Order</text>
+      </g>
+
+      <!-- Pharmacy Card 2 -->
+      <g id="PharmacyCard2" transform="translate(0, 150)">
+        <rect width="342" height="100" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+        <rect x="16" y="16" width="48" height="48" rx="12" fill="rgba(255, 193, 7, 0.15)"/>
+        <text x="40" y="46" fill="#FFC107" font-family="sans-serif" font-size="22" text-anchor="middle">💊</text>
+        
+        <text x="76" y="32" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">CarePlus Chemist</text>
+        <text x="76" y="50" fill="#8E9BAE" font-family="sans-serif" font-size="12">📍 1.2 miles away • Closes 10 PM</text>
+        
+        <rect x="76" y="62" width="100" height="22" rx="6" fill="rgba(255, 193, 7, 0.15)"/>
+        <text x="126" y="77" fill="#FFC107" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">⚡ 30-min Delivery</text>
+
+        <rect x="250" y="32" width="76" height="36" rx="10" fill="rgba(255,255,255,0.1)"/>
+        <text x="288" y="55" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600" text-anchor="middle">View</text>
+      </g>
+    </g>
+
+    <!-- Bottom Navigation Bar -->
+    <g id="BottomNavBar" transform="translate(0, 756)">
+      <rect width="390" height="88" rx="0" fill="#070c18" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      
+      <!-- Nav Items -->
+      <!-- Home Active -->
+      <g transform="translate(36, 16)">
+        <circle cx="20" cy="14" r="16" fill="rgba(0, 245, 160, 0.15)"/>
+        <path d="M13 18 L20 10 L27 18 L27 24 L13 24 Z" fill="#00f5a0"/>
+        <text x="20" y="36" fill="#00f5a0" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle">Home</text>
+      </g>
+      <!-- Search -->
+      <g transform="translate(116, 16)">
+        <circle cx="20" cy="14" r="7" fill="none" stroke="#8E9BAE" stroke-width="2"/>
+        <line x1="25" y1="19" x2="30" y2="24" stroke="#8E9BAE" stroke-width="2"/>
+        <text x="20" y="36" fill="#8E9BAE" font-family="sans-serif" font-size="10" text-anchor="middle">Search</text>
+      </g>
+      <!-- Prescriptions -->
+      <g transform="translate(196, 16)">
+        <rect x="12" y="6" width="16" height="18" rx="3" fill="none" stroke="#8E9BAE" stroke-width="2"/>
+        <text x="20" y="36" fill="#8E9BAE" font-family="sans-serif" font-size="10" text-anchor="middle">Orders</text>
+      </g>
+      <!-- Profile -->
+      <g transform="translate(276, 16)">
+        <circle cx="20" cy="11" r="5" fill="none" stroke="#8E9BAE" stroke-width="2"/>
+        <path d="M11 24 C11 19 15 17 20 17 C25 17 29 19 29 24" fill="none" stroke="#8E9BAE" stroke-width="2"/>
+        <text x="20" y="36" fill="#8E9BAE" font-family="sans-serif" font-size="10" text-anchor="middle">Profile</text>
+      </g>
+
+      <!-- Home Indicator bar -->
+      <rect x="130" y="74" width="130" height="4" rx="2" fill="#FFFFFF" opacity="0.4"/>
+    </g>
+
+  </g>
+</svg>

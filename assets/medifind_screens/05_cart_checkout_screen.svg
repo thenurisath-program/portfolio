@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b1329"/><stop offset="100%" stop-color="#050a14"/></linearGradient>
+    <linearGradient id="accent5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00d2ff"/><stop offset="100%" stop-color="#00f5a0"/></linearGradient>
+  </defs>
+  <g id="Page5_Cart_Checkout_Screen">
+    <rect width="390" height="844" rx="36" fill="url(#bg5)"/>
+    <text x="30" y="34" fill="#FFF" font-family="sans-serif" font-size="14" font-weight="700">9:41</text>
+    
+    <text x="24" y="75" fill="#00f5a0" font-family="sans-serif" font-size="16" font-weight="700">← Back</text>
+    <text x="195" y="75" fill="#FFF" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle">Your Cart (2 items)</text>
+
+    <!-- Cart Item 1 -->
+    <g transform="translate(24, 105)">
+      <rect width="342" height="95" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <text x="20" y="32" fill="#FFF" font-family="sans-serif" font-size="15" font-weight="700">Amoxicillin 500mg</text>
+      <text x="20" y="50" fill="#8E9BAE" font-family="sans-serif" font-size="12">Store: CityCare Pharmacy</text>
+      <text x="20" y="72" fill="#00f5a0" font-family="sans-serif" font-size="16" font-weight="800">$12.49</text>
+      <!-- Qty Stepper -->
+      <rect x="250" y="30" width="72" height="32" rx="8" fill="rgba(255,255,255,0.08)"/>
+      <text x="286" y="51" fill="#FFF" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">-  1  +</text>
+    </g>
+
+    <!-- Cart Item 2 -->
+    <g transform="translate(24, 215)">
+      <rect width="342" height="95" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+      <text x="20" y="32" fill="#FFF" font-family="sans-serif" font-size="15" font-weight="700">Metformin 850mg</text>
+      <text x="20" y="50" fill="#8E9BAE" font-family="sans-serif" font-size="12">Store: CityCare Pharmacy</text>
+      <text x="20" y="72" fill="#00d2ff" font-family="sans-serif" font-size="16" font-weight="800">$8.99</text>
+      <rect x="250" y="30" width="72" height="32" rx="8" fill="rgba(255,255,255,0.08)"/>
+      <text x="286" y="51" fill="#FFF" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle">-  1  +</text>
+    </g>
+
+    <!-- Price Breakdown Card -->
+    <g transform="translate(24, 330)">
+      <rect width="342" height="190" rx="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+      <text x="20" y="32" fill="#FFF" font-family="sans-serif" font-size="15" font-weight="700">Payment Breakdown</text>
+      
+      <text x="20" y="62" fill="#8E9BAE" font-family="sans-serif" font-size="13">Subtotal</text>
+      <text x="322" y="62" fill="#FFF" font-family="sans-serif" font-size="13" text-anchor="end">$21.48</text>
+
+      <text x="20" y="90" fill="#8E9BAE" font-family="sans-serif" font-size="13">Delivery Fee (Express)</text>
+      <text x="322" y="90" fill="#FFF" font-family="sans-serif" font-size="13" text-anchor="end">$2.99</text>
+
+      <text x="20" y="118" fill="#8E9BAE" font-family="sans-serif" font-size="13">Prescription Discount</text>
+      <text x="322" y="118" fill="#00f5a0" font-family="sans-serif" font-size="13" text-anchor="end">-$3.00</text>
+
+      <line x1="20" y1="135" x2="322" y2="135" stroke="rgba(255,255,255,0.08)"/>
+
+      <text x="20" y="165" fill="#FFF" font-family="sans-serif" font-size="16" font-weight="800">Total Payable</text>
+      <text x="322" y="165" fill="#00f5a0" font-family="sans-serif" font-size="18" font-weight="900" text-anchor="end">$21.47</text>
+    </g>
+
+    <!-- Bottom Checkout Button -->
+    <g transform="translate(24, 750)">
+      <rect width="342" height="54" rx="14" fill="url(#accent5)"/>
+      <text x="171" y="33" fill="#0b1329" font-family="sans-serif" font-size="16" font-weight="800" text-anchor="middle">Proceed to Payment →</text>
+    </g>
+  </g>
+</svg>
